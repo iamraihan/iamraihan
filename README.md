@@ -6,7 +6,7 @@
 
 #### Web App Developer
 
-Software Engineer with experience in TypeScript, NodeJS, Python, PHP, React.js, Next.js, Redux, Tanstack Query, GraphQL, ES6, NestJS, FastAPI, Laravel, PostgreSQL, MongoDB, WEB API, Docker, Kubernetes and Microservices. Your passion lies in conjuring seamless user experiences and effortlessly navigating the digital wilds.
+Software Engineer with experience in TypeScript, NodeJS, Python, PHP, React.js, Next.js, Redux, TanStack Query, GraphQL, ES6, NestJS, FastAPI, Laravel, PostgreSQL, MongoDB, WEB API, Docker, Kubernetes and Microservices. My passion lies in conjuring seamless user experiences and effortlessly navigating the digital wilds.
 
 :coffee: &emsp;Connect with me!
 
