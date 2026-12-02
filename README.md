@@ -6,7 +6,7 @@
 
 #### Web App Developer
 
-Software Engineer with experience in TypeScript, NodeJS, Python, PHP, React.js, Next.js, Redux, TanStack Query, GraphQL, ES6, NestJS, FastAPI, Laravel, PostgreSQL, MongoDB, WEB API, Docker, Kubernetes and Microservices. My passion lies in conjuring seamless user experiences and effortlessly navigating the digital wilds.
+Software Engineer with experience in TypeScript, NodeJS, Go, Rust, Python, PHP, React.js, Next.js, Redux, TanStack Query, GraphQL, ES6, NestJS, FastAPI, Laravel, MikroORM, PostgreSQL, MongoDB, WEB API, Docker, Kubernetes, Microservices and LLM apps (RAG). My passion lies in conjuring seamless user experiences and effortlessly navigating the digital wilds.
 
 :coffee: &emsp;Connect with me!
 
@@ -23,6 +23,8 @@ Software Engineer with experience in TypeScript, NodeJS, Python, PHP, React.js, 
 [![JavaScript](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#)
 [![TypeScript](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#)
 [![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&labelColor=black&logo=python&logoColor=3776AB)](#)
+[![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&labelColor=black&logo=go&logoColor=00ADD8)](#)
+[![Rust](https://img.shields.io/badge/-Rust-F74C00?style=for-the-badge&labelColor=black&logo=rust&logoColor=F74C00)](#)
 [![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&labelColor=black&logo=php&logoColor=777BB4)](#)
 [![React](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#)
 [![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](#)
@@ -36,10 +38,13 @@ Software Engineer with experience in TypeScript, NodeJS, Python, PHP, React.js, 
 [![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=for-the-badge&labelColor=black&logo=laravel&logoColor=FF2D20)](#)
 [![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&labelColor=black&logo=graphql&logoColor=E10098)](#)
 [![Microservices](https://img.shields.io/badge/-Microservices-1572B6?style=for-the-badge&labelColor=black&logo=buffer&logoColor=1572B6)](#)
+[![LLM Apps](https://img.shields.io/badge/-LLM_Apps-10A37F?style=for-the-badge&labelColor=black)](#)
+[![RAG](https://img.shields.io/badge/-RAG-8E44AD?style=for-the-badge&labelColor=black)](#)
 [![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&labelColor=black&logo=mysql&logoColor=4479A1)](#)
 [![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&labelColor=black&logo=postgresql&logoColor=4169E1)](#)
 [![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)](#)
 [![TypeORM](https://img.shields.io/badge/-TypeORM-FE0902?style=for-the-badge&labelColor=black&logo=typeorm&logoColor=FE0902)](#)
+[![MikroORM](https://img.shields.io/badge/-MikroORM-2C3E50?style=for-the-badge&labelColor=black&logoColor=white)](#)
 [![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=for-the-badge&labelColor=black&logo=prisma&logoColor=white)](#)
 [![Mongoose](https://img.shields.io/badge/-Mongoose-880000?style=for-the-badge&labelColor=black&logo=mongoose&logoColor=880000)](#)
 [![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&labelColor=black&logo=docker&logoColor=2496ED)](#)
