@@ -18,17 +18,17 @@ Right now I'm focused on building LLM features that hold up in production, and I
   <tr>
     <td width="36" align="center">💼</td>
     <td width="130"><b>Now</b></td>
-    <td>Software Engineer at <a href="https://wedevs.com">weDevs</a>, building <a href="https://flycommerce.com">FlyCommerce</a> (2025 to now)</td>
+    <td>Software Engineer at <a href="https://wedevs.com">weDevs</a>, building <a href="https://flycommerce.com">FlyCommerce</a></td>
+  </tr>
+  <tr>
+    <td align="center">🕘</td>
+    <td><b>Before</b></td>
+    <td>JavaScript Developer at Gain Solutions, Frontend Developer at UIHUT</td>
   </tr>
   <tr>
     <td align="center">📈</td>
     <td><b>Experience</b></td>
     <td>5+ years building and shipping production web apps</td>
-  </tr>
-  <tr>
-    <td align="center">🕘</td>
-    <td><b>Before</b></td>
-    <td>JavaScript Developer at Gain Solutions (2023 to 2025), Frontend Developer at UIHUT (2022 to 2023)</td>
   </tr>
   <tr>
     <td align="center">🎯</td>
