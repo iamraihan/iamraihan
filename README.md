@@ -94,28 +94,7 @@ Lately I've been spending most of my time on two things: building LLM features t
 
 ## 🧰 Tech stack
 
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=ts,js,py,go,rust,php&perline=12" alt="Languages">
-
-**Frontend**<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,tauri&perline=12" alt="Frontend">
-
-**Backend**<br>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,laravel,graphql&perline=12" alt="Backend">
-
-**Data and messaging**<br>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma,rabbitmq&perline=12" alt="Data and messaging">
-
-**DevOps and tools**<br>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,linux,vscode&perline=12" alt="DevOps and tools">
-
-**AI**<br>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge">
-<img src="https://img.shields.io/badge/RAG-8E44AD?style=for-the-badge">
-<img src="https://img.shields.io/badge/Vector_Search-10A37F?style=for-the-badge">
-<img src="https://img.shields.io/badge/MCP-3B4A6B?style=for-the-badge">
-<img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white">
+<img src="asset/stack.png" width="100%" alt="Tech stack. Languages: TypeScript, JavaScript, Python, Go, Rust, PHP, SQL. Frontend: React, Next.js, Redux Toolkit, TanStack Query, Tailwind CSS, Tauri. Backend: Node.js, NestJS, Express, FastAPI, Laravel, GraphQL. Data and search: PostgreSQL, MongoDB, Redis, Prisma, TypeORM, MikroORM, Typesense. AI and LLM: LangChain, LangGraph, RAG, vector search, MCP, Claude Code. Messaging and infra: RabbitMQ, Socket.io, Pusher, Docker, Kubernetes, Git.">
 
 ## 🛠️ How I work
 
