@@ -47,6 +47,15 @@ Lately I've been spending most of my time on two things: building LLM features t
   </tr>
 </table>
 
+## ⚡ I build fast with AI, and I know where it breaks
+
+> [!IMPORTANT]
+> I use **Claude Code** every day to ship faster. But I wrote code by hand for years before AI tools existed, so I know exactly where AI-generated code goes wrong, and I fix it **before** it reaches production.
+
+AI is quick at the happy path. It tends to miss **empty states, slow networks, duplicate requests, bad data and permission gaps**. Those are the cases I check in every change, and I review every line myself before it ships.
+
+**Workflow-driven, not agent-driven.** I don't hand features to an autonomous agent and hope for the best. I plan the change, break it into small reviewable steps, and let AI handle the typing while I own the design decisions, the edge cases and the final review. That keeps the speed of AI without letting it quietly ship something wrong.
+
 ## 🚀 Work I'm proud of
 
 <table>
@@ -198,18 +207,6 @@ Lately I've been spending most of my time on two things: building LLM features t
       <b>📦 Ship small and often</b>
       <br><br>
       Something working in front of people beats a perfect plan.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>🧩 Sweat the corners</b>
-      <br><br>
-      Empty states, slow networks, duplicate requests, bad data, missing permissions. I wrote code by hand for years before AI tools, so I know where things break.
-    </td>
-    <td width="50%" valign="top">
-      <b>🤖 AI for speed, my own review for correctness</b>
-      <br><br>
-      I use Claude Code daily with a <code>CLAUDE.md</code> per project, custom skills and lint and type-check hooks, and I read every change before it ships.
     </td>
   </tr>
 </table>
