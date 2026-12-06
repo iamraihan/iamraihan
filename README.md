@@ -29,7 +29,7 @@ Lately I've been spending most of my time on two things: building LLM features t
   </tr>
   <tr>
     <td>🌱 <b>Exploring</b></td>
-    <td>Forward deployed engineering, agentic AI, Rust and Go</td>
+    <td>Forward deployed engineering: working directly with customers to ship solutions inside their workflows</td>
   </tr>
   <tr>
     <td>📍 <b>Based in</b></td>
