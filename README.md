@@ -4,7 +4,7 @@
   <a href="https://raihanali.com"><img src="https://img.shields.io/badge/Website-raihanali.com-2448C8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://www.linkedin.com/in/iamraihanali/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:raihanali.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://twitter.com/iamraihanali"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://x.com/iamraihanali"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="https://stackoverflow.com/users/15541133/"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"></a>
 </p>
 
@@ -12,13 +12,13 @@
 
 I'm a full stack software engineer from Dhaka with **5+ years** of shipping web products, from the database schema up to the button people click.
 
-Lately I've been spending most of my time on two things: building LLM features that hold up in production, and learning what **forward deployed engineering** looks like in practice. That means working close to the people with the problem, figuring out what they actually need, and getting a working solution into their hands quickly.
+Right now I'm focused on building LLM features that hold up in production, and I'm moving toward **forward deployed engineering**: working close to the people with the problem and getting a working solution into their hands fast.
 
 <table>
   <tr>
     <td width="36" align="center">💼</td>
     <td width="130"><b>Now</b></td>
-    <td>Software Engineer at <a href="https://wedevs.com">weDevs</a>, building <a href="https://flycommerce.com">FlyCommerce</a></td>
+    <td>Software Engineer at <a href="https://wedevs.com">weDevs</a>, building <a href="https://flycommerce.com">FlyCommerce</a> (2025 to now)</td>
   </tr>
   <tr>
     <td align="center">📈</td>
@@ -28,17 +28,17 @@ Lately I've been spending most of my time on two things: building LLM features t
   <tr>
     <td align="center">🕘</td>
     <td><b>Before</b></td>
-    <td>JavaScript Developer at Gain Solutions, Frontend Developer at UIHUT</td>
+    <td>JavaScript Developer at Gain Solutions (2023 to 2025), Frontend Developer at UIHUT (2022 to 2023)</td>
   </tr>
   <tr>
     <td align="center">🎯</td>
     <td><b>Focus</b></td>
-    <td>End-to-end product work: React and Next.js, NestJS, PostgreSQL, queues, RAG and agents</td>
+    <td>End-to-end product work: React and Next.js, NestJS, PostgreSQL, queues and LLM features</td>
   </tr>
   <tr>
     <td align="center">🌱</td>
     <td><b>Exploring</b></td>
-    <td>Forward deployed engineering: working directly with customers to ship solutions inside their workflows</td>
+    <td>Forward deployed engineering</td>
   </tr>
   <tr>
     <td align="center">📍</td>
@@ -56,6 +56,8 @@ AI is quick at the happy path. It tends to miss **empty states, slow networks, d
 
 **Workflow-driven, not agent-driven.** I don't hand features to an autonomous agent and hope for the best. I plan the change, break it into small reviewable steps, and let AI handle the typing while I own the design decisions, the edge cases and the final review. That keeps the speed of AI without letting it quietly ship something wrong.
 
+**Problem first, then code.** I ask why, find the real constraint, then scope it. Something working in front of people beats a perfect plan, so I ship small and often.
+
 ## 🚀 Work I'm proud of
 
 <table>
@@ -64,11 +66,11 @@ AI is quick at the happy path. It tends to miss **empty states, slow networks, d
       <h3><a href="https://flycommerce.com">🛒 FlyCommerce</a></h3>
       Multi-vendor e-commerce SaaS. I built the JSON-driven page builder, storefronts, checkout, subscriptions and international payments, plus event-driven order and inventory flows on RabbitMQ with retries and dead-letter queues.
       <br><br>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white">
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-      <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white">
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white">
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
       <br><br>
       <a href="https://youtu.be/qpgOHoH8Rps">▶️ Watch the overview</a>
     </td>
@@ -76,10 +78,10 @@ AI is quick at the happy path. It tends to miss **empty states, slow networks, d
       <h3><a href="https://www.uniteliving.no">🏠 Unite Living</a></h3>
       Property and co-living platform. Smart search, interactive maps, multi-user bookings, and real-time notifications that stay correct after a dropped connection.
       <br><br>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-      <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white">
-      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white">
-      <img src="https://img.shields.io/badge/Pusher-300D4F?style=flat-square&logo=pusher&logoColor=white">
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+      <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL">
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+      <img src="https://img.shields.io/badge/Pusher-300D4F?style=flat-square&logo=pusher&logoColor=white" alt="Pusher">
     </td>
   </tr>
   <tr>
@@ -87,20 +89,20 @@ AI is quick at the happy path. It tends to miss **empty states, slow networks, d
       <h3><a href="https://payrun.app/">💸 Payrun</a></h3>
       HR and payroll SaaS. Employee management, payroll automation and time tracking.
       <br><br>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white">
-      <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white">
-      <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white">
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+      <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL">
+      <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux">
     </td>
     <td width="50%" valign="top">
       <h3>🤖 RAG Knowledge Assistant</h3>
       Answers questions from a company's own documents, with sources, using an agentic retrieval flow.
       <br><br>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white">
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square">
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph">
     </td>
   </tr>
 </table>
@@ -194,26 +196,9 @@ AI is quick at the happy path. It tends to miss **empty states, slow networks, d
   </tr>
 </table>
 
-## 🛠️ How I work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>🔍 Start from the problem, not the ticket</b>
-      <br><br>
-      Ask why, find the real constraint, then scope it.
-    </td>
-    <td width="50%" valign="top">
-      <b>📦 Ship small and often</b>
-      <br><br>
-      Something working in front of people beats a perfect plan.
-    </td>
-  </tr>
-</table>
-
 ---
 
 <p align="center">
   <b>Looking for an engineer who can own a problem end to end?</b><br>
-  Say hi on <a href="https://www.linkedin.com/in/iamraihanali/">LinkedIn</a> or by <a href="mailto:raihanali.dev@gmail.com">email</a>.
+  Say hi on <a href="https://www.linkedin.com/in/iamraihanali/">LinkedIn</a> or by <a href="mailto:raihanali.dev@gmail.com">email</a>, or see more at <a href="https://raihanali.com">raihanali.com</a>.
 </p>
