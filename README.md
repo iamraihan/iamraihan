@@ -1,53 +1,222 @@
-![Github Banner](asset/raihan_ali_linkedin_banner.png)
+<img src="asset/banner.png" alt="Raihan Ali, Full Stack Software Engineer" width="100%">
 
-## Hi,<img src="./asset/hello.gif" width="28px" height="30px" alt="hi">
+<p align="center">
+  <a href="https://raihanali.com"><img src="https://img.shields.io/badge/Website-raihanali.com-2448C8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/iamraihanali/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:raihanali.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://twitter.com/iamraihanali"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://stackoverflow.com/users/15541133/"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"></a>
+</p>
 
-### I'm Raihan Ali
+## 👋 Hi, I'm Raihan
 
-#### Web App Developer
+I'm a full stack software engineer from Dhaka with **5+ years** of shipping web products, from the database schema up to the button people click.
 
-Software Engineer with experience in TypeScript, NodeJS, Go, Rust, Python, PHP, React.js, Next.js, Redux, TanStack Query, GraphQL, ES6, NestJS, FastAPI, Laravel, MikroORM, PostgreSQL, MongoDB, WEB API, Docker, Kubernetes, Microservices and LLM apps (RAG). My passion lies in conjuring seamless user experiences and effortlessly navigating the digital wilds.
+Lately I've been spending most of my time on two things: building LLM features that hold up in production, and learning what **forward deployed engineering** looks like in practice. That means working close to the people with the problem, figuring out what they actually need, and getting a working solution into their hands quickly.
 
-:coffee: &emsp;Connect with me!
+<table>
+  <tr>
+    <td width="36" align="center">💼</td>
+    <td width="130"><b>Now</b></td>
+    <td>Software Engineer at <a href="https://wedevs.com">weDevs</a>, building <a href="https://flycommerce.com">FlyCommerce</a></td>
+  </tr>
+  <tr>
+    <td align="center">📈</td>
+    <td><b>Experience</b></td>
+    <td>5+ years building and shipping production web apps</td>
+  </tr>
+  <tr>
+    <td align="center">🕘</td>
+    <td><b>Before</b></td>
+    <td>JavaScript Developer at Gain Solutions, Frontend Developer at UIHUT</td>
+  </tr>
+  <tr>
+    <td align="center">🎯</td>
+    <td><b>Focus</b></td>
+    <td>End-to-end product work: React and Next.js, NestJS, PostgreSQL, queues, RAG and agents</td>
+  </tr>
+  <tr>
+    <td align="center">🌱</td>
+    <td><b>Exploring</b></td>
+    <td>Forward deployed engineering: working directly with customers to ship solutions inside their workflows</td>
+  </tr>
+  <tr>
+    <td align="center">📍</td>
+    <td><b>Based in</b></td>
+    <td>Dhaka, Bangladesh (UTC+6), open to remote work</td>
+  </tr>
+</table>
 
-[![Facebook Badge](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/iamraihan)
-[![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iamraihanali/) [![Instagram Badge](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/imraihanali) [![Twitter Badge](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/iamraihanali) [![stackoverflow Badge](https://img.shields.io/badge/stackoverflow-eb750f?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/15541133/) [![Mail Badge](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raihanali.dev@gmail.com)
+## 🚀 Work I'm proud of
 
-:hearts: &emsp; I love coding and it's my passion. <br/>
-:computer: &emsp;Most used line of code `console.log("hello world")` <br/>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://flycommerce.com">🛒 FlyCommerce</a></h3>
+      Multi-vendor e-commerce SaaS. I built the JSON-driven page builder, storefronts, checkout, subscriptions and international payments, plus event-driven order and inventory flows on RabbitMQ with retries and dead-letter queues.
+      <br><br>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+      <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white">
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white">
+      <br><br>
+      <a href="https://youtu.be/qpgOHoH8Rps">▶️ Watch the overview</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.uniteliving.no">🏠 Unite Living</a></h3>
+      Property and co-living platform. Smart search, interactive maps, multi-user bookings, and real-time notifications that stay correct after a dropped connection.
+      <br><br>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+      <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white">
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white">
+      <img src="https://img.shields.io/badge/Pusher-300D4F?style=flat-square&logo=pusher&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://payrun.app/">💸 Payrun</a></h3>
+      HR and payroll SaaS. Employee management, payroll automation and time tracking.
+      <br><br>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white">
+      <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white">
+      <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white">
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 RAG Knowledge Assistant</h3>
+      Answers questions from a company's own documents, with sources, using an agentic retrieval flow.
+      <br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white">
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square">
+    </td>
+  </tr>
+</table>
 
-#### Languages and Tools
+## 🧪 Open source and side projects
 
-[![HTML](https://img.shields.io/badge/-html-dd4b25?style=for-the-badge&labelColor=black&logo=html5&logoColor=dd4b25)](#)
-[![CSS](https://img.shields.io/badge/-css-254bdd?style=for-the-badge&labelColor=black&logo=css3&logoColor=254bdd)](#)
-[![JavaScript](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#)
-[![TypeScript](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#)
-[![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&labelColor=black&logo=python&logoColor=3776AB)](#)
-[![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&labelColor=black&logo=go&logoColor=00ADD8)](#)
-[![Rust](https://img.shields.io/badge/-Rust-F74C00?style=for-the-badge&labelColor=black&logo=rust&logoColor=F74C00)](#)
-[![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&labelColor=black&logo=php&logoColor=777BB4)](#)
-[![React](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#)
-[![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](#)
-[![Redux](https://img.shields.io/badge/-Redux-764ABC?style=for-the-badge&labelColor=black&logo=redux&logoColor=764ABC)](#)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-092749?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4&labelColor=000000)](#)
-[![Bootstrap](https://img.shields.io/badge/-bootstrap-8011f5?style=for-the-badge&labelColor=black&logo=bootstrap&logoColor=8011f5)](#)
-[![Node.js](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#)
-[![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)](#)
-[![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=for-the-badge&labelColor=black&logo=nestjs&logoColor=E0234E)](#)
-[![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&labelColor=black&logo=fastapi&logoColor=009688)](#)
-[![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=for-the-badge&labelColor=black&logo=laravel&logoColor=FF2D20)](#)
-[![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&labelColor=black&logo=graphql&logoColor=E10098)](#)
-[![Microservices](https://img.shields.io/badge/-Microservices-1572B6?style=for-the-badge&labelColor=black&logo=buffer&logoColor=1572B6)](#)
-[![LLM Apps](https://img.shields.io/badge/-LLM_Apps-10A37F?style=for-the-badge&labelColor=black)](#)
-[![RAG](https://img.shields.io/badge/-RAG-8E44AD?style=for-the-badge&labelColor=black)](#)
-[![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&labelColor=black&logo=mysql&logoColor=4479A1)](#)
-[![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&labelColor=black&logo=postgresql&logoColor=4169E1)](#)
-[![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)](#)
-[![TypeORM](https://img.shields.io/badge/-TypeORM-FE0902?style=for-the-badge&labelColor=black&logo=typeorm&logoColor=FE0902)](#)
-[![MikroORM](https://img.shields.io/badge/-MikroORM-2C3E50?style=for-the-badge&labelColor=black&logoColor=white)](#)
-[![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=for-the-badge&labelColor=black&logo=prisma&logoColor=white)](#)
-[![Mongoose](https://img.shields.io/badge/-Mongoose-880000?style=for-the-badge&labelColor=black&logo=mongoose&logoColor=880000)](#)
-[![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&labelColor=black&logo=docker&logoColor=2496ED)](#)
-[![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&labelColor=black&logo=kubernetes&logoColor=326CE5)](#)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](#)
-[![VS Code](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white)](#)
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [prayer-times](https://github.com/iamraihan/prayer-times) | Prayer times in your system tray, with alarms and self-updates | Rust, Tauri 2, React |
+| [clipboard-history](https://github.com/iamraihan/clipboard-history) | Press Super+V to search everything you've copied, on Linux, macOS and Windows | Rust, Tauri |
+| [agentic-rag-backend](https://github.com/iamraihan/agentic-rag-backend) + [client](https://github.com/iamraihan/agentic-rag-client) | Agentic RAG app over your own documents | FastAPI, LangGraph, React |
+| [agentic-rag-vectrodb-server-nestjs](https://github.com/iamraihan/agentic-rag-vectrodb-server-nestjs) | The same idea with a NestJS vector search server | NestJS, TypeScript |
+| [nest-ecommerce](https://github.com/iamraihan/nest-ecommerce) | E-commerce backend | NestJS, TypeScript |
+
+## 🧰 Tech stack
+
+<table>
+  <tr>
+    <td width="36" align="center">💻</td>
+    <td width="170"><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
+      <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+      <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+    </td>
+  </tr>
+  <tr>
+    <td width="36" align="center">🎨</td>
+    <td width="170"><b>Frontend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+      <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit">
+      <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query">
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+      <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri">
+    </td>
+  </tr>
+  <tr>
+    <td width="36" align="center">⚙️</td>
+    <td width="170"><b>Backend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS">
+      <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+      <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL">
+    </td>
+  </tr>
+  <tr>
+    <td width="36" align="center">🗄️</td>
+    <td width="170"><b>Data and search</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma">
+      <img src="https://img.shields.io/badge/TypeORM-FE0902?style=for-the-badge&logo=typeorm&logoColor=white" alt="TypeORM">
+      <img src="https://img.shields.io/badge/MikroORM-2C3E50?style=for-the-badge" alt="MikroORM">
+      <img src="https://img.shields.io/badge/Typesense-D52B5C?style=for-the-badge" alt="Typesense">
+    </td>
+  </tr>
+  <tr>
+    <td width="36" align="center">🤖</td>
+    <td width="170"><b>AI and LLM</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph">
+      <img src="https://img.shields.io/badge/RAG-8E44AD?style=for-the-badge" alt="RAG">
+      <img src="https://img.shields.io/badge/Vector_Search-10A37F?style=for-the-badge" alt="Vector Search">
+      <img src="https://img.shields.io/badge/MCP-3B4A6B?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP">
+      <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
+    </td>
+  </tr>
+  <tr>
+    <td width="36" align="center">🚢</td>
+    <td width="170"><b>Messaging and infra</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
+      <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io">
+      <img src="https://img.shields.io/badge/Pusher-300D4F?style=for-the-badge&logo=pusher&logoColor=white" alt="Pusher">
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+    </td>
+  </tr>
+</table>
+
+## 🛠️ How I work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🔍 Start from the problem, not the ticket</b>
+      <br><br>
+      Ask why, find the real constraint, then scope it.
+    </td>
+    <td width="50%" valign="top">
+      <b>📦 Ship small and often</b>
+      <br><br>
+      Something working in front of people beats a perfect plan.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🧩 Sweat the corners</b>
+      <br><br>
+      Empty states, slow networks, duplicate requests, bad data, missing permissions. I wrote code by hand for years before AI tools, so I know where things break.
+    </td>
+    <td width="50%" valign="top">
+      <b>🤖 AI for speed, my own review for correctness</b>
+      <br><br>
+      I use Claude Code daily with a <code>CLAUDE.md</code> per project, custom skills and lint and type-check hooks, and I read every change before it ships.
+    </td>
+  </tr>
+</table>
+
+---
+
+<p align="center">
+  <b>Looking for an engineer who can own a problem end to end?</b><br>
+  Say hi on <a href="https://www.linkedin.com/in/iamraihanali/">LinkedIn</a> or by <a href="mailto:raihanali.dev@gmail.com">email</a>.
+</p>
