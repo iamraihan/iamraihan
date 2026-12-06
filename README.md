@@ -10,7 +10,7 @@
 
 ## 👋 Hi, I'm Raihan
 
-I'm a full stack software engineer from Dhaka with about five years of shipping web products, from the database schema up to the button people click.
+I'm a full stack software engineer from Dhaka with **5+ years** of shipping web products, from the database schema up to the button people click.
 
 Lately I've been spending most of my time on two things: building LLM features that hold up in production, and learning what **forward deployed engineering** looks like in practice. That means working close to the people with the problem, figuring out what they actually need, and getting a working solution into their hands quickly.
 
@@ -18,6 +18,10 @@ Lately I've been spending most of my time on two things: building LLM features t
   <tr>
     <td>💼 <b>Now</b></td>
     <td>Software Engineer at <a href="https://wedevs.com">weDevs</a>, building <a href="https://flycommerce.com">FlyCommerce</a></td>
+  </tr>
+  <tr>
+    <td>📈 <b>Experience</b></td>
+    <td>5+ years building and shipping production web apps</td>
   </tr>
   <tr>
     <td>🕘 <b>Before</b></td>
