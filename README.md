@@ -16,27 +16,33 @@ Lately I've been spending most of my time on two things: building LLM features t
 
 <table>
   <tr>
-    <td>💼 <b>Now</b></td>
+    <td width="36" align="center">💼</td>
+    <td width="130"><b>Now</b></td>
     <td>Software Engineer at <a href="https://wedevs.com">weDevs</a>, building <a href="https://flycommerce.com">FlyCommerce</a></td>
   </tr>
   <tr>
-    <td>📈 <b>Experience</b></td>
+    <td align="center">📈</td>
+    <td><b>Experience</b></td>
     <td>5+ years building and shipping production web apps</td>
   </tr>
   <tr>
-    <td>🕘 <b>Before</b></td>
+    <td align="center">🕘</td>
+    <td><b>Before</b></td>
     <td>JavaScript Developer at Gain Solutions, Frontend Developer at UIHUT</td>
   </tr>
   <tr>
-    <td>🎯 <b>Focus</b></td>
+    <td align="center">🎯</td>
+    <td><b>Focus</b></td>
     <td>End-to-end product work: React and Next.js, NestJS, PostgreSQL, queues, RAG and agents</td>
   </tr>
   <tr>
-    <td>🌱 <b>Exploring</b></td>
+    <td align="center">🌱</td>
+    <td><b>Exploring</b></td>
     <td>Forward deployed engineering: working directly with customers to ship solutions inside their workflows</td>
   </tr>
   <tr>
-    <td>📍 <b>Based in</b></td>
+    <td align="center">📍</td>
+    <td><b>Based in</b></td>
     <td>Dhaka, Bangladesh (UTC+6), open to remote work</td>
   </tr>
 </table>
@@ -89,18 +95,19 @@ Lately I've been spending most of my time on two things: building LLM features t
 ## 🧪 Open source and side projects
 
 | Project | What it does | Built with |
-|---|---|---|
-| 🕌 [prayer-times](https://github.com/iamraihan/prayer-times) | Prayer times in your system tray, with alarms and self-updates | Rust, Tauri 2, React |
-| 📋 [clipboard-history](https://github.com/iamraihan/clipboard-history) | Press Super+V to search everything you've copied, on Linux, macOS and Windows | Rust, Tauri |
-| 🧠 [agentic-rag-backend](https://github.com/iamraihan/agentic-rag-backend) + [client](https://github.com/iamraihan/agentic-rag-client) | Agentic RAG app over your own documents | FastAPI, LangGraph, React |
-| 🔎 [agentic-rag-vectrodb-server-nestjs](https://github.com/iamraihan/agentic-rag-vectrodb-server-nestjs) | The same idea with a NestJS vector search server | NestJS, TypeScript |
-| 🛍️ [nest-ecommerce](https://github.com/iamraihan/nest-ecommerce) | E-commerce backend | NestJS, TypeScript |
+|:--|:--|:--|
+| [prayer-times](https://github.com/iamraihan/prayer-times) | Prayer times in your system tray, with alarms and self-updates | Rust, Tauri 2, React |
+| [clipboard-history](https://github.com/iamraihan/clipboard-history) | Press Super+V to search everything you've copied, on Linux, macOS and Windows | Rust, Tauri |
+| [agentic-rag-backend](https://github.com/iamraihan/agentic-rag-backend) + [client](https://github.com/iamraihan/agentic-rag-client) | Agentic RAG app over your own documents | FastAPI, LangGraph, React |
+| [agentic-rag-vectrodb-server-nestjs](https://github.com/iamraihan/agentic-rag-vectrodb-server-nestjs) | The same idea with a NestJS vector search server | NestJS, TypeScript |
+| [nest-ecommerce](https://github.com/iamraihan/nest-ecommerce) | E-commerce backend | NestJS, TypeScript |
 
 ## 🧰 Tech stack
 
 <table>
   <tr>
-    <td width="190"><b>💻 Languages</b></td>
+    <td width="36" align="center">💻</td>
+    <td width="170"><b>Languages</b></td>
     <td>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
@@ -112,7 +119,8 @@ Lately I've been spending most of my time on two things: building LLM features t
     </td>
   </tr>
   <tr>
-    <td width="190"><b>🎨 Frontend</b></td>
+    <td width="36" align="center">🎨</td>
+    <td width="170"><b>Frontend</b></td>
     <td>
       <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
       <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
@@ -123,7 +131,8 @@ Lately I've been spending most of my time on two things: building LLM features t
     </td>
   </tr>
   <tr>
-    <td width="190"><b>⚙️ Backend</b></td>
+    <td width="36" align="center">⚙️</td>
+    <td width="170"><b>Backend</b></td>
     <td>
       <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
       <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS">
@@ -134,7 +143,8 @@ Lately I've been spending most of my time on two things: building LLM features t
     </td>
   </tr>
   <tr>
-    <td width="190"><b>🗄️ Data and search</b></td>
+    <td width="36" align="center">🗄️</td>
+    <td width="170"><b>Data and search</b></td>
     <td>
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
@@ -146,7 +156,8 @@ Lately I've been spending most of my time on two things: building LLM features t
     </td>
   </tr>
   <tr>
-    <td width="190"><b>🤖 AI and LLM</b></td>
+    <td width="36" align="center">🤖</td>
+    <td width="170"><b>AI and LLM</b></td>
     <td>
       <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
       <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph">
@@ -157,7 +168,8 @@ Lately I've been spending most of my time on two things: building LLM features t
     </td>
   </tr>
   <tr>
-    <td width="190"><b>🚢 Messaging and infra</b></td>
+    <td width="36" align="center">🚢</td>
+    <td width="170"><b>Messaging and infra</b></td>
     <td>
       <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
       <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io">
@@ -171,10 +183,32 @@ Lately I've been spending most of my time on two things: building LLM features t
 
 ## 🛠️ How I work
 
-- 🔍 **Start from the problem, not the ticket.** Ask why, find the real constraint, then scope it.
-- 📦 **Ship small and often.** Something working in front of people beats a perfect plan.
-- 🧩 **Sweat the corners.** Empty states, slow networks, duplicate requests, bad data, missing permissions. I wrote code by hand for years before AI tools, so I know where things break.
-- 🤖 **AI for speed, my own review for correctness.** I use Claude Code daily with a `CLAUDE.md` per project, custom skills and lint and type-check hooks, and I read every change before it ships.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🔍 Start from the problem, not the ticket</b>
+      <br><br>
+      Ask why, find the real constraint, then scope it.
+    </td>
+    <td width="50%" valign="top">
+      <b>📦 Ship small and often</b>
+      <br><br>
+      Something working in front of people beats a perfect plan.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🧩 Sweat the corners</b>
+      <br><br>
+      Empty states, slow networks, duplicate requests, bad data, missing permissions. I wrote code by hand for years before AI tools, so I know where things break.
+    </td>
+    <td width="50%" valign="top">
+      <b>🤖 AI for speed, my own review for correctness</b>
+      <br><br>
+      I use Claude Code daily with a <code>CLAUDE.md</code> per project, custom skills and lint and type-check hooks, and I read every change before it ships.
+    </td>
+  </tr>
+</table>
 
 ---
 
