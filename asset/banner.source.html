@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400&display=block" rel="stylesheet">
+<style>
+:root{--paper:#E8ECF0;--ink:#14213D;--cobalt:#2448C8;--slate:#5B6B82;--rule:#B8C2CF}
+*{margin:0;box-sizing:border-box}
+html,body{width:1584px;height:396px;background:var(--paper);overflow:hidden}
+body{position:relative;font-family:'IBM Plex Sans',sans-serif;color:var(--ink)}
+.grid{position:absolute;inset:0;background-image:radial-gradient(var(--rule) 1px,transparent 1.2px);background-size:24px 24px;opacity:.55;
+ -webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 38%,#000 60%);mask-image:linear-gradient(90deg,transparent 0,transparent 38%,#000 60%)}
+.id{position:absolute;left:96px;top:92px}
+h1{font-family:'Bricolage Grotesque';font-weight:700;font-size:84px;letter-spacing:-2.5px;line-height:.95}
+.role{margin-top:18px;font-size:30px;font-weight:500;color:var(--ink)}
+.meta{margin-top:26px;font-size:19px;color:var(--slate);display:flex;gap:28px}
+.meta span{display:flex;align-items:center;gap:9px}
+.meta svg{width:18px;height:18px;stroke:var(--slate);fill:none;stroke-width:1.8}
+.diagram{position:absolute;left:760px;top:0;width:824px;height:396px}
+.node text{font-family:'IBM Plex Sans'}
+</style></head><body>
+<div class="grid"></div>
+<div class="id">
+ <h1>Raihan Ali</h1>
+ <div class="role">Full Stack Software Engineer</div>
+ <div class="meta">
+  <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>raihanali.com</span>
+  <span><svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>github.com/iamraihan</span>
+ </div>
+</div>
+<svg class="diagram" viewBox="0 0 824 396">
+ <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2448C8"/></marker></defs>
+ <g font-family="IBM Plex Sans" >
+ <!-- path line -->
+ <path d="M150 150 H258" stroke="#2448C8" stroke-width="2" marker-end="url(#a)"/>
+ <path d="M422 150 H530" stroke="#2448C8" stroke-width="2" marker-end="url(#a)"/>
+ <path d="M612 192 V246" stroke="#2448C8" stroke-width="2" marker-end="url(#a)"/>
+ <!-- nodes -->
+ <g><rect x="0" y="110" width="150" height="80" rx="6" fill="#fff" stroke="#14213D" stroke-width="1.6"/>
+  <text x="18" y="143" font-size="19" font-weight="500" fill="#14213D">Browser</text>
+  <text x="18" y="170" font-size="15" fill="#5B6B82">React · Next.js</text></g>
+ <g><rect x="260" y="110" width="162" height="80" rx="6" fill="#fff" stroke="#14213D" stroke-width="1.6"/>
+  <text x="278" y="143" font-size="19" font-weight="500" fill="#14213D">API</text>
+  <text x="278" y="170" font-size="15" fill="#5B6B82">NestJS · FastAPI</text></g>
+ <g><rect x="532" y="110" width="166" height="80" rx="6" fill="#fff" stroke="#14213D" stroke-width="1.6"/>
+  <text x="550" y="143" font-size="19" font-weight="500" fill="#14213D">Queue</text>
+  <text x="550" y="170" font-size="15" fill="#5B6B82">RabbitMQ · Redis</text></g>
+ <g><rect x="532" y="248" width="166" height="80" rx="6" fill="#14213D"/>
+  <text x="550" y="281" font-size="19" font-weight="500" fill="#E8ECF0">Database</text>
+  <text x="550" y="308" font-size="15" fill="#B8C2CF">PostgreSQL</text></g>
+ <g><rect x="260" y="248" width="162" height="80" rx="6" fill="none" stroke="#2448C8" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="278" y="281" font-size="19" font-weight="500" fill="#2448C8">LLM</text>
+  <text x="278" y="308" font-size="15" fill="#5B6B82">RAG · LangGraph</text></g>
+ <path d="M422 288 H530" stroke="#2448C8" stroke-width="1.6" stroke-dasharray="5 4"/>
+ <path d="M340 192 V246" stroke="#2448C8" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+ </g>
+</svg>
+</body></html>
